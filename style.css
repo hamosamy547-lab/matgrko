@@ -1,0 +1,69 @@
+/* الخلفية */
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  /* الخلفية */
+  background-image: url("5.jpg");
+  background-size: cover;              /* تغطي الشاشة بالكامل */
+  background-repeat: no-repeat;        /* ما تتكرر */
+  background-position: center center;  /* دايمًا في النص */
+  background-attachment: fixed;        /* ثابتة مع التمرير */
+  background-color: #000;              /* لون خلفية لو الصورة مش مغطية كله */
+}
+
+/* الهيدر */
+header {
+  background-color: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(5px);
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between; /* اللوجو شمال - الأزرار يمين */
+  align-items: center;
+}
+
+/* اللوجو */
+.logo {
+  margin: 0;
+  font-size: 24px;
+}
+
+/* شريط التنقل */
+.navbar {
+  display: flex;
+  gap: 10px;
+  flex-wrap: nowrap; /* الأزرار تفضل جنب بعض */
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #000;
+  background: rgba(255,255,255,0.8);
+  padding: 6px 12px;   /* أزرار صغيرة */
+  border-radius: 5px;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.navbar a:hover {
+  background: rgba(0,0,0,0.1);
+}
+
+/* على الشاشات الصغيرة */
+@media (max-width: 768px) {
+  header {
+    flex-direction: row;          /* يفضلوا صف واحد */
+    justify-content: space-between;
+  }
+
+  .navbar {
+    flex-direction: row;          /* الأزرار جنب بعض */
+    flex-wrap: nowrap;            /* ماينزلشوا تحت بعض */
+  }
+
+  .navbar a {
+    font-size: 12px;              /* أصغر شوية */
+    padding: 5px 10px;
+  }
+}

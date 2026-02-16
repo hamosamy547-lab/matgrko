@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجركم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo">متجركم</h1>
+        <nav class="navbar">
+            <a href="index.html">HOME</a>
+            <a href="help.html">HELP</a>
+            <a href="contact.html">CONTACT</a>
+            <input type="search" placeholder="ابحث عن منتج..." aria-label="Search" required>
+        </nav>
+    </header>
+    <section>
+        <h2>يرجي انشاء حساب  لتاكيد عمليه الشراء</h2>
+        <form action="log1.html" method="get">
+            <fieldset>
+                <legend>انشاء حساب</legend>
+                <label for="name"></label>
+                <input type="text" id="name" name="name" placeholder="ادخل اسمك" value="" required>
+                <br>
+                <label for="email"></label>
+                <input type="email" id="email" name="email" placeholder="ادخل بريدك الالكتروني" value="" required>
+                <br>
+                <label for="phone"></label>
+                <input type="tel" id="phone" name="phone" placeholder="ادخل رقم هاتفك" value="" required>
+                <br>
+                <label for="password"></label>
+                <input type="password" id="password" name="password" placeholder="ادخل كلمة المرور" value="" required>
+                <br>
+                <label for="dob"></label>
+                <input type="date" id="dob" name="dob" placeholder="ادخل تاريخ ميلادك" value="" required>
+                <br>
+                <label for="">الجنس :</label>
+                <input type="radio" id="male" name="gender" value="male" required>
+                <label for="male">ذكر</label>
+                <input type="radio" id="female" name="gender" value="female" required>
+                <label for="female">أنثى</label>
+                <br>
+                <input type="submit" value="'انشاء حساب">
+                <br>
+                <p>لديك حساب بالفعل؟ <a href="log1.html">تسجيل الدخول</a></p>
+            </fieldset>
+    </section>
+</body>
+</html>

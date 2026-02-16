@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجركم</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 class="logo">متجركم</h1>
+        <nav class="navbar">
+            <a href="index.html">HOME</a>
+            <a href="help.html">HELP</a>
+            <a href="contact.html">CONTACT</a>
+            <input type="search" placeholder="ابحث عن منتج..." aria-label="Search" required>
+        </nav>
+    </header>
+    <section>
+        <h2>مساعدة</h2>
+        <p>إذا كنت بحاجة إلى مساعدة، يرجى اتباع الخطوات التالية:</p>
+        <ol>
+            <li>تأكد من أن لديك اتصال بالإنترنت.</li>
+            <li>قم بتحديث الصفحة إذا واجهت أي مشكلة في العرض.</li>
+            <li>إذا كنت تواجه مشكلة في تسجيل الدخول، تأكد من إدخال بياناتك بشكل صحيح.</li>
+            <li>للحصول على دعم فني، يرجى الاتصال بنا عبر الهاتف أو البريد الإلكتروني المذكور في صفحة الاتصال.</li>
+            <li>يمكنك أيضًا متابعة حساباتنا على وسائل التواصل الاجتماعي للحصول على تحديثات ومساعدة إضافية.</li>
+            <li>إذا لم تجد ما تبحث عنه، يرجى التواصل معنا من خلال صفحة الاتصال.</li>
+        </ol>
+        <h3>للحصول على مساعدة إضافية، يرجى زيارة صفحة الاتصال : <a href="contact.html">اتصل بنا</a></h3>
+        <h3>لتحسين مستوي الخدمه يرجي الاجابه عن الاستبيان التالي:</h3>
+        <form action="#" method="get">
+            <fieldset>
+                <legend>الاستبيان</legend>
+                <label for="satisfaction">كيف تقيم سهوله التصفح داخل المتجر؟</label>
+                <select id="satisfaction" name="satisfaction" value="" required>
+                    <option value="">اختر مستوى الرضا</option>
+                    <option value="very_satisfied">ممتاز</option>
+                    <option value="satisfied">جيد</option>
+                    <option value="neutral">مقبول</option>
+                    <option value="dissatisfied">سيء</option>
+                </select>
+                <br><br>
+                <label for="comments">هل وجدت المنتجات التي تبحث عنها بسهولة؟</label>
+                <select name="comments" id="comments" value="" required>
+                    <option value="">اختر إجابتك</option>
+                    <option value="yes">نعم</option>
+                    <option value="no">لا</option>
+                </select>
+                <br><br>
+                <label for="improvement">هل الصوره والوصف الخاص بالمنتجات واضح ودقيق؟</label>
+                <select name="improvement" id="improvement" value="" required>
+                    <option value="">اختر إجابتك</option>
+                    <option value="yes">نعم</option>
+                    <option value="no">لا</option>
+                </select>
+                <br><br>
+                <label for="recommend">كيف تقيم سهوله الدفع؟</label>
+                <select name="recommend" id="recommend" value="" required>
+                    <option value="">اختر إجابتك</option>
+                    <option value="very_satisfied">ممتاز</option>
+                    <option value="satisfied">جيد</option>
+                    <option value="neutral">مقبول</option>
+                    <option value="dissatisfied">سيء</option>
+                </select>
+                <br><br>
+                <label for="shipping">هل كانت عمليه الشحن والتوصيل في الوقت المتوقع؟</label>
+                <select name="shipping" id="shipping" value="" required>
+                    <option value="">اختر إجابتك</option>
+                    <option value="yes">نعم</option>
+                    <option value="no">لا</option>
+                </select>
+                <br><br>
+                <label for="product">هل المنتج وصل بنفس المواصفات المذكورة؟</label>
+                <select name="product" id="product" value="" required>
+                    <option value="">اختر إجابتك</option>
+                    <option value="yes">نعم</option>
+                    <option value="no">لا</option>
+                </select>
+                <br><br>
+                <label for="quality">كيف تقيم جوده المنتج مقارنه بالسعر؟</label>
+                <select name="quality" id="quality" value="" required>
+                    <option value="">اختر إجابتك</option>
+                    <option value="very_satisfied">ممتاز</option>
+                    <option value="satisfied">جيد</option>
+                    <option value="neutral">مقبول</option>
+                    <option value="dissatisfied">سيء</option>
+                </select>
+                <br><br>
+                <label for="problems">هل وجدت أي مشكلة في المنتج بعد الاستلام؟</label>
+                <select name="problems" id="problems" value="" required>
+                    <option value="">اختر إجابتك</option>
+                    <option value="yes">نعم</option>
+                    <option value="no">لا</option>
+                </select>
+                <br><br>
+                <label for="customer_service">هل كان التواصل مع خدمه العملاء سريع وفعال؟</label>
+                <select name="customer_service" id="customer_service" value="" required>
+                    <option value="">اختر إجابتك</option>
+                    <option value="yes">نعم</option>
+                    <option value="no">لا</option>
+                </select>
+                <br><br>
+                <label for="resolution">هل تم حل مشكلتك (ان وجدت ) بشكل مرضي؟</label>
+                <select name="resolution" id="resolution" value="" required>
+                    <option value="">اختر إجابتك</option>
+                    <option value="yes">نعم</option>
+                    <option value="no">لا</option>
+                </select>
+                <br><br>
+                <label for="professionalism">كيف تقيم مستوي الاحترافيه في التعامل مع العملاء؟</label>
+                <select name="professionalism" id="professionalism" value="" required>
+                    <option value="">اختر إجابتك</option>
+                    <option value="very_satisfied">ممتاز</option>
+                    <option value="satisfied">جيد</option>
+                    <option value="neutral">مقبول</option>
+                    <option value="dissatisfied">سيء</option>
+                </select>
+                <br><br>
+                <label for="overall">كيف تقيم تجربتك بشكل عام مع المتجر؟</label>
+                <select name="overall" id="overall" value="" required>
+                    <option value="">اختر إجابتك</option>
+                    <option value="very_satisfied">ممتاز</option>
+                    <option value="satisfied">جيد</option>
+                    <option value="neutral">مقبول</option>
+                    <option value="dissatisfied">سيء</option>
+                </select>
+                <br><br>
+                <label for="recommend">هل تنصح الآخرين بالشراء من المتجر؟</label>
+                <select name="recommend" id="recommend" value="" required>
+                    <option value="">اختر إجابتك</option>
+                    <option value="yes">نعم</option>
+                    <option value="no">لا</option>
+                </select>
+                <br><br>
+                <label for="favorite_feature">ما اكثر شئ اعجبك ف التجربه؟</label>
+                <input type="text" name="favorite_feature" id="favorite_feature" value="" required>
+                <br><br>
+                <label for="improvement_suggestion">هل لديك أي اقتراحات لتحسين تجربتك في المستقبل؟</label>
+                <input type="text" name="improvement_suggestion" id="improvement_suggestion" value="" required>
+                <br><br>
+                <input type="submit" value="إرسال">
+            </fieldset>
+        </form>
+    </section>
+</body>
+</html>
